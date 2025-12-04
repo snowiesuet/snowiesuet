@@ -2,7 +2,7 @@
 #### I am Snowie. I am a frontend developer. I love painting the internet with css.
 
 - :computer: I’m currently working as a Frontend Developer.
-- 🌱 I’m currently learning AI/ML and [building bots](https://github.com/snowiesuet/PepeBotPy) with Python.
+- 🌱 I’m currently learning AI/ML and [building bots](https://github.com/snowiesuet/Mizuto) with Python.
 - 👯 I’m looking to collaborate on any exciting projects that come my way.
 - ⚡ hobbies: video games, dogs & trading 
 
