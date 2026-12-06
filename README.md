@@ -1,30 +1,22 @@
-## Hi there 👋
-#### I am Snowie. I am a frontend developer. I love painting the internet with css.
+## Snowie Leung
 
-- :computer: I’m currently working as a Frontend Developer.
-- 🌱 I’m currently building a trading simulation bot [building bots](https://github.com/snowiesuet/Propability) with Python.
-- 👯 I’m looking to collaborate on any exciting projects that come my way.
-- ⚡ hobbies: video games, dogs & trading 
+Senior frontend engineer. React, TypeScript, JavaScript, React Native, Node, and AEM. Based in Michigan, looking for remote roles.
 
----
+### Selected work
 
-#### Connect with me on
-[<img height="28" width="28" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />](https://www.linkedin.com/in/snowieleung/)&nbsp;&nbsp;
-[<img height="28" width="28" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />](mailto:snowiesuet@gmail.com)
+- [Propability](https://github.com/snowiesuet/Propability) — Python simulator for prop-firm evaluations and payouts. About 60% of the planned study; the README reports 49 simulator tests passing as of 3 Nov 2026.
+- [Mizuto](https://github.com/snowiesuet/Mizuto) — Python backtester with two engines, walk-forward analysis, and Monte Carlo permutation tests.
+- [Portfolio](https://snowiesuet.github.io/) — personal site.
 
----
+### Links
 
-#### Languages, Frameworks and Tools:
+- Portfolio: [snowiesuet.github.io](https://snowiesuet.github.io/)
+- LinkedIn: [linkedin.com/in/snowieleung](https://www.linkedin.com/in/snowieleung/)
+- Email: [snowiewebdev@gmail.com](mailto:snowiewebdev@gmail.com)
+- GitHub: [github.com/snowiesuet](https://github.com/snowiesuet)
 
-<img height="32" width="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"/>&nbsp;
-<img height="32" width="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"/>&nbsp;
-<img width="32" height="32" alt="typescript-256" src="https://github.com/user-attachments/assets/534af66f-6ef9-4ac4-a170-07427c1e19ed" />
-<img height="32" width="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"/>&nbsp;
-<img width="32" height="32" alt="python-logo-452175197" src="https://github.com/user-attachments/assets/dec26b24-20af-41cc-b98c-681fc7017629" />
-<img height="32" width="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"/>&nbsp;
-<img height="32" width="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"/>&nbsp;
-<img height="32" width="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"/>
+### Stack I actually use in public work
 
+React, TypeScript, JavaScript, React Native, Node.js, HTML, CSS, Python.
 
-
----
+AEM, jQuery, and Handlebars are from professional work, not from these public repos. I am not listing Next.js or GraphQL here; they are not in the public repositories.
